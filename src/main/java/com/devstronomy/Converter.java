@@ -107,7 +107,7 @@ final class Converter implements CommandLineRunner {
         // 'Unknown*' is used as a value for a surface pressure of giant gas planets.
         // See https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html#surp for more.
         //
-        // '?' is used for unknown parameters in https://ssd.jpl.nasa.gov/?sat_phys_par
+        // '?' is used for unknown parameters in https://ssd.jpl.nasa.gov/sats/phys_par/
         if (str.equals("Unknown*") || str.equals("?")) {
             return null;
         }
